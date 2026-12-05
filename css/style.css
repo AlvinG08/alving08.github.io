@@ -147,6 +147,7 @@ a { color: inherit; }
 }
 .term:nth-child(2) { animation-delay: .08s; }
 .term:nth-child(3) { animation-delay: .16s; }
+.term:nth-child(4) { animation-delay: .24s; }
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
 .term-bar {
@@ -244,6 +245,39 @@ h1 { font-size: 22px; line-height: 1.25; font-weight: 700; letter-spacing: -0.01
 .note { margin-top: 16px; font-size: 13px; color: var(--muted); }
 .note::before { content: '> '; color: var(--accent); }
 
+/* Certifications */
+.certs { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.cert {
+  height: 100%;
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px;
+  padding: 16px 10px 14px;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: border-color .2s, background-color .2s, transform .2s;
+}
+.cert:hover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-2px); }
+.cert img { width: 64px; height: 64px; }
+.cert-name { font-size: 12px; font-weight: 700; line-height: 1.35; }
+.cert-meta { font-size: 11px; color: var(--faint); margin-top: auto; }
+
+.sub { margin: 18px 0 10px; font-size: 12px; color: var(--faint); }
+.sub::before { content: '# '; color: var(--accent); }
+.skill-badges { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 12px 6px 10px;
+  font-size: 12px; color: var(--muted); text-decoration: none;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  transition: border-color .2s, color .2s;
+}
+.skill-badge:hover { border-color: var(--accent); color: var(--text); }
+.skill-badge svg { width: 16px; height: 16px; color: var(--accent); }
+
+.more { display: inline-block; margin-top: 16px; font-size: 13px; color: var(--accent); text-decoration: none; }
+.more:hover { text-decoration: underline; }
+
 /* Footer */
 .foot {
   position: relative; z-index: 1;
@@ -259,6 +293,11 @@ h1 { font-size: 22px; line-height: 1.25; font-weight: 700; letter-spacing: -0.01
   .profile { flex-direction: column; align-items: flex-start; gap: 14px; }
   .avatar { width: 96px; height: 96px; }
   .link .file { display: none; }
+  .certs { grid-template-columns: 1fr; }
+  .cert { display: grid; grid-template-columns: 48px 1fr; column-gap: 14px; row-gap: 2px; align-items: center; text-align: left; padding: 12px 14px; }
+  .cert img { width: 48px; height: 48px; grid-row: span 2; }
+  .cert-name { align-self: end; }
+  .cert-meta { margin-top: 0; align-self: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {

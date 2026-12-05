@@ -15,6 +15,9 @@
       tagInfra: 'Infrastructure',
       tagFinance: 'Finance',
       note: "Let's talk about investments, technology or new ideas.",
+      validUntil: 'Valid until',
+      skillBadges: 'Skill badges',
+      allCredly: 'View all on Credly',
       langLabel: 'Cambiar a español',
       toLight: 'Switch to light mode',
       toDark: 'Switch to dark mode'
@@ -30,6 +33,9 @@
       tagInfra: 'Infraestructura',
       tagFinance: 'Finanzas',
       note: '¡Hablemos de inversiones, tecnología o nuevas ideas!',
+      validUntil: 'Válida hasta',
+      skillBadges: 'Insignias de habilidades',
+      allCredly: 'Ver todas en Credly',
       langLabel: 'Switch to English',
       toLight: 'Cambiar a modo claro',
       toDark: 'Cambiar a modo oscuro'
