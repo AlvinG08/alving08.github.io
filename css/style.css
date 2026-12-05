@@ -278,6 +278,20 @@ h1 { font-size: 22px; line-height: 1.25; font-weight: 700; letter-spacing: -0.01
 .more { display: inline-block; margin-top: 16px; font-size: 13px; color: var(--accent); text-decoration: none; }
 .more:hover { text-decoration: underline; }
 
+/* 404 page */
+.host { text-decoration: none; }
+.err { color: #ff5f57; font-size: 13px; margin-top: -6px; word-break: break-all; }
+.big-404 {
+  margin: 22px 0 6px;
+  font-family: inherit; font-size: 13px; line-height: 1.15;
+  color: var(--accent);
+  text-shadow: 0 0 12px var(--accent-glow);
+  overflow-x: auto;
+}
+.page-404 .bio { margin-top: 12px; margin-bottom: 18px; }
+.page-404 .stack { flex: 1; justify-content: center; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
 /* Footer */
 .foot {
   position: relative; z-index: 1;

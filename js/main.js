@@ -18,6 +18,9 @@
       validUntil: 'Valid until',
       skillBadges: 'Skill badges',
       allCredly: 'View all on Credly',
+      notFound: 'No such file or directory',
+      notFoundText: "The page you're looking for doesn't exist or was moved.",
+      goHome: 'Back to home',
       langLabel: 'Cambiar a español',
       toLight: 'Switch to light mode',
       toDark: 'Switch to dark mode'
@@ -36,6 +39,9 @@
       validUntil: 'Válida hasta',
       skillBadges: 'Insignias de habilidades',
       allCredly: 'Ver todas en Credly',
+      notFound: 'No existe el archivo o directorio',
+      notFoundText: 'La página que buscás no existe o se movió.',
+      goHome: 'Volver al inicio',
       langLabel: 'Switch to English',
       toLight: 'Cambiar a modo claro',
       toDark: 'Cambiar a modo oscuro'
@@ -92,6 +98,13 @@
   /* ---------- Email (assembled at runtime so scrapers can't read it) ---------- */
   document.querySelectorAll('.js-mail').forEach((a) => {
     a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d;
+  });
+
+  /* ---------- 404: show the requested path ---------- */
+  document.querySelectorAll('.req-path').forEach((el) => {
+    let path = location.pathname;
+    try { path = decodeURIComponent(path); } catch (e) { /* malformed URL: show raw */ }
+    el.textContent = path.slice(0, 80);
   });
 
   /* ---------- Footer year ---------- */

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <title>404 — ArmestLinks</title>
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/site-icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/site-icon-180.png">
+
+  <!-- Absolute paths: this page is served for any missing URL, at any depth -->
+  <script src="/js/boot.js"></script>
+  <link rel="preload" href="/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="page-404">
+  <canvas class="rain" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="host" href="/"><span class="prompt-user">juan</span>@armestlinks</a>
+    <div class="controls">
+      <button class="ctrl lang-toggle" type="button" aria-label="Cambiar a español">
+        <span class="opt" data-for="en">EN</span><span class="sep">/</span><span class="opt" data-for="es">ES</span>
+      </button>
+      <button class="ctrl theme-toggle" type="button" aria-label="Toggle theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 1 1 9.5 3a7 7 0 0 0 11.5 11.5z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="stack">
+    <section class="term">
+      <div class="term-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="term-title">~/404</span>
+      </div>
+      <div class="term-body">
+        <p class="cmd"><span class="ps1">$</span> cd <span class="req-path">/unknown</span></p>
+        <p class="err">bash: cd: <span class="req-path">/unknown</span>: <span data-i18n="notFound">No such file or directory</span></p>
+
+        <pre class="big-404" aria-hidden="true">
+ _  _    ___   _  _
+| || |  / _ \ | || |
+| || |_| | | || || |_
+|__   _| |_| ||__   _|
+   |_|  \___/    |_|</pre>
+        <h1 class="sr-only">404</h1>
+
+        <p class="bio" data-i18n="notFoundText">The page you're looking for doesn't exist or was moved.</p>
+
+        <a class="link primary back" href="/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+          <span class="label" data-i18n="goHome">Back to home</span>
+          <span class="file">cd ~</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span class="year">2026</span> Juan Pablo Armesto</span>
+    <span class="sep">·</span>
+    <span>armestlinks.com.ar</span>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
