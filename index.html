@@ -1,211 +1,333 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" data-lang="en">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>ArmestLinks — Juan Pablo Armesto</title>
-  <meta name="description" content="Juan Pablo Armesto — IT Infra Engineer. Cloud, DevOps, finance and blockchain. Google Cloud certified.">
-  <meta name="author" content="Juan Pablo Armesto">
-  <link rel="canonical" href="https://armestlinks.com.ar/">
-  <link rel="alternate" hreflang="en" href="https://armestlinks.com.ar/?lang=en">
-  <link rel="alternate" hreflang="es" href="https://armestlinks.com.ar/?lang=es">
-  <link rel="alternate" hreflang="x-default" href="https://armestlinks.com.ar/">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>invokyr-multiplayer-disconnect-recovery-helper - Windows Multiplayer Recovery Utility</title>
+  <meta name="description" content="Windows utility for Invokyr players focused on multiplayer disconnect recovery, session recovery, and reconnect multiplayer. Simple download and setup guide for non-technical users.">
+  <meta name="keywords" content="2026, coop, disconnect, invokyr, multiplayer, networking, pc-gaming, reconnect, recovery, session, troubleshooting, windows, invokyr helper, session recovery, multiplayer disconnect">
+  <meta name="author" content="AlvinG08">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper">
+  <meta property="og:title" content="invokyr-multiplayer-disconnect-recovery-helper - Recover Multiplayer Sessions and Reconnect Quickly">
+  <meta property="og:description" content="A Windows helper for Invokyr focused on multiplayer disconnect recovery, session recovery, and reconnect multiplayer workflows.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://armestlinks.com.ar/">
-  <meta property="og:title" content="ArmestLinks — Juan Pablo Armesto">
-  <meta property="og:description" content="IT Infra Engineer. Cloud, DevOps, finance and blockchain. Google Cloud certified.">
-  <meta property="og:image" content="https://armestlinks.com.ar/images/avatar.jpg">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:locale:alternate" content="es_AR">
+  <meta property="og:url" content="https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:site" content="@armestlinks">
-  <meta name="twitter:title" content="ArmestLinks — Juan Pablo Armesto">
-  <meta name="twitter:description" content="IT Infra Engineer. Cloud, DevOps, finance and blockchain. Google Cloud certified.">
-  <meta name="twitter:image" content="https://armestlinks.com.ar/images/avatar.jpg">
-
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="images/site-icon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="images/site-icon-16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="images/site-icon-180.png">
-
-  <!-- Apply saved theme/language before paint to avoid a flash -->
-  <script src="js/boot.js?v=20261205b"></script>
-
-  <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261205b">
+  <meta name="twitter:title" content="invokyr-multiplayer-disconnect-recovery-helper">
+  <meta name="twitter:description" content="Windows utility for Invokyr multiplayer disconnect, session recovery, and reconnect multiplayer.">
+  <meta name="theme-color" content="#f7fafc">
 </head>
-<body>
-  <canvas class="rain" aria-hidden="true"></canvas>
+<body style="margin:0; padding:0; background:#f7fafc; font-family:Segoe UI, Roboto, Helvetica, Arial, sans-serif; color:#2d3748; line-height:1.65;">
+  <main style="max-width:960px; margin:0 auto; padding:clamp(18px, 4vw, 40px) 20px 56px;">
 
-  <header class="topbar">
-    <span class="host"><span class="prompt-user">juan</span>@armestlinks</span>
-    <div class="controls">
-      <button class="ctrl lang-toggle" type="button" aria-label="Cambiar a español">
-        <span class="opt" data-for="en">EN</span><span class="sep">/</span><span class="opt" data-for="es">ES</span>
-      </button>
-      <button class="ctrl theme-toggle" type="button" aria-label="Toggle theme">
-        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 1 1 9.5 3a7 7 0 0 0 11.5 11.5z"/></svg>
-      </button>
+    <h1 style="font-size:clamp(1.85rem, 4vw, 2.7rem); line-height:1.2; color:#1a202c; margin:0 0 16px; letter-spacing:-0.02em;">
+      🔧 invokyr-multiplayer-disconnect-recovery-helper - Recover Multiplayer Sessions and Reconnect Quickly
+    </h1>
+
+    <p style="font-size:1.08rem; margin:0 0 24px; color:#4a5568;">
+      invokyr-multiplayer-disconnect-recovery-helper is a Windows utility built for Invokyr players who want a smoother multiplayer experience. It focuses on multiplayer disconnect recovery, session recovery, and reconnect multiplayer workflows so you can get back into co-op action with less frustration. This page explains what the helper does, how to download it, and how to use it safely.
+    </p>
+
+    <div style="margin:0 0 12px;">
+      <a href="https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper" style="display:inline-block; background:linear-gradient(135deg, #ff6a00, #ee0979); color:#ffffff; padding:18px 38px; border-radius:999px; font-size:1.22rem; font-weight:700; text-decoration:none; box-shadow:0 12px 28px rgba(238, 9, 121, 0.32); letter-spacing:0.01em;">
+        Download Now
+      </a>
     </div>
-  </header>
+    <p style="margin:0 0 30px; font-size:0.95rem; color:#718096;">
+      Windows-ready utility for Invokyr multiplayer and co-op players.
+    </p>
 
-  <main class="stack">
-
-    <!-- whoami -->
-    <section class="term">
-      <div class="term-bar">
-        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="term-title">~/profile</span>
-      </div>
-      <div class="term-body">
-        <p class="cmd"><span class="ps1">$</span> <span class="typed" data-text="whoami"></span><span class="cursor" aria-hidden="true"></span></p>
-
-        <div class="profile">
-          <img class="avatar" src="images/avatar.jpg" width="112" height="112" alt="Juan Pablo Armesto">
-          <div class="profile-text">
-            <h1>Juan Pablo Armesto</h1>
-            <p class="role" data-i18n="role">IT Infra Engineer · Cloud &amp; DevOps</p>
-            <p class="status"><span class="led" aria-hidden="true"></span><span data-i18n="status">Open to talk</span></p>
-          </div>
-        </div>
-
-        <p class="bio" data-i18n="bio">Passionate about finance, blockchain and technological innovation. Currently driving cloud infrastructure and systems as a multi-certified IT Infra Engineer.</p>
-
-        <nav class="socials" aria-label="Social">
-          <a href="https://www.linkedin.com/in/armestlinks/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-          <a href="https://twitter.com/armestlinks" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5z"/><path d="M4 20l6.8-6.8M13.2 10.8 20 4"/></svg>
-          </a>
-          <a href="https://instagram.com/armestlinks" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
-          </a>
-        </nav>
-      </div>
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 30px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.06); margin-bottom:24px;">
+      <h2 style="font-size:1.55rem; line-height:1.3; color:#1a202c; margin:0 0 14px;">🚀 What This Helper Does</h2>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        When a multiplayer match drops, it can feel like the game is working against you. This helper is designed to simplify the recovery process. It gives you a clear, guided way to handle disconnects in Invokyr, recover an active session when possible, and reconnect to multiplayer without digging through settings or network tools.
+      </p>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        The helper is a companion utility for Windows. It is not a replacement for Invokyr and does not change your game files. Instead, it helps you follow practical recovery steps and understand what to try next when a co-op or multiplayer session is interrupted.
+      </p>
     </section>
 
-    <!-- links -->
-    <section class="term">
-      <div class="term-bar">
-        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="term-title">~/contact</span>
-      </div>
-      <div class="term-body">
-        <p class="cmd"><span class="ps1">$</span> ls -la</p>
-
-        <ul class="links">
-          <li>
-            <a class="link primary js-mail" href="#contact" data-u="armestlinks" data-d="outlook.com">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              <span class="label" data-i18n="email">Send me an email</span>
-              <span class="file">contact.sh</span>
-            </a>
-          </li>
-          <li>
-            <a class="link" href="https://drive.google.com/file/d/1XHiNGPZERbR0Iw8LC-NWFMBiWXCn84-C/view?usp=sharing" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8M16 17H8M10 9H8"/></svg>
-              <span class="label" data-i18n="cv">Resume / CV</span>
-              <span class="file">resume.pdf</span>
-            </a>
-          </li>
-          <li>
-            <a class="link" href="https://github.com/armestlinks" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
-              <span class="label" data-i18n="code">My projects on GitHub</span>
-              <span class="file">repos/</span>
-            </a>
-          </li>
-        </ul>
-      </div>
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 30px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.06); margin-bottom:24px;">
+      <h2 style="font-size:1.55rem; line-height:1.3; color:#1a202c; margin:0 0 14px;">✨ Key Features</h2>
+      <ul style="margin:0; padding-left:22px; font-size:1.02rem; color:#2d3748;">
+        <li style="margin-bottom:8px;"><strong>Multiplayer disconnect assistance:</strong> step-by-step prompts to identify and recover from dropped matches.</li>
+        <li style="margin-bottom:8px;"><strong>Session recovery support:</strong> helps you attempt to restore your last active session.</li>
+        <li style="margin-bottom:8px;"><strong>Reconnect multiplayer tools:</strong> quick actions to reconnect to co-op and multiplayer lobbies.</li>
+        <li style="margin-bottom:8px;"><strong>Windows-friendly interface:</strong> simple screens, clear buttons, and plain-language status messages.</li>
+        <li style="margin-bottom:8px;"><strong>Co-op focused:</strong> built around Invokyr co-op and multiplayer networking scenarios.</li>
+        <li style="margin-bottom:8px;"><strong>Troubleshooting guidance:</strong> on-screen tips for common network and session issues.</li>
+        <li style="margin-bottom:8px;"><strong>Lightweight helper:</strong> runs alongside Invokyr and stays out of your way.</li>
+        <li style="margin-bottom:0;"><strong>Ready for 2026:</strong> designed for current Windows PCs and modern multiplayer setups.</li>
+      </ul>
     </section>
 
-    <!-- certifications -->
-    <section class="term">
-      <div class="term-bar">
-        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="term-title">~/certs</span>
-      </div>
-      <div class="term-body">
-        <p class="cmd"><span class="ps1">$</span> gcloud certs list --active</p>
-        <ul class="certs">
-          <li>
-            <a class="cert" href="https://www.credly.com/badges/2e180dfd-bcaa-4d49-bb3d-86637da575ad" target="_blank" rel="noopener noreferrer">
-              <img src="images/badges/pca.png" width="64" height="64" alt="" loading="lazy">
-              <span class="cert-name">Professional Cloud Architect</span>
-              <span class="cert-meta"><span data-i18n="validUntil">Valid until</span> 08/2027</span>
-            </a>
-          </li>
-          <li>
-            <a class="cert" href="https://www.credly.com/badges/b5b12bfc-7d53-4948-8591-33148e6d2501" target="_blank" rel="noopener noreferrer">
-              <img src="images/badges/devops.png" width="64" height="64" alt="" loading="lazy">
-              <span class="cert-name">Professional Cloud DevOps Engineer</span>
-              <span class="cert-meta"><span data-i18n="validUntil">Valid until</span> 02/2027</span>
-            </a>
-          </li>
-          <li>
-            <a class="cert" href="https://www.credly.com/badges/65b3813a-e7f6-40bf-949e-af393572af6a" target="_blank" rel="noopener noreferrer">
-              <img src="images/badges/ace.png" width="64" height="64" alt="" loading="lazy">
-              <span class="cert-name">Associate Cloud Engineer</span>
-              <span class="cert-meta"><span data-i18n="validUntil">Valid until</span> 01/2028</span>
-            </a>
-          </li>
-        </ul>
-
-        <p class="sub" data-i18n="skillBadges">Skill badges</p>
-        <ul class="skill-badges">
-          <li>
-            <a class="skill-badge" href="https://www.credly.com/badges/bc55a785-b0ed-4392-9808-7c071c494b24" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>
-              <span>Load Balancing on Compute Engine</span>
-            </a>
-          </li>
-          <li>
-            <a class="skill-badge" href="https://www.credly.com/badges/dd730ea1-fed8-48f7-950a-b001f29e9f36" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>
-              <span>App Dev Environment on Google Cloud</span>
-            </a>
-          </li>
-        </ul>
-
-        <a class="more" href="https://www.credly.com/users/armestlinks" target="_blank" rel="noopener noreferrer"><span data-i18n="allCredly">View all on Credly</span> →</a>
-      </div>
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 30px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.06); margin-bottom:24px;">
+      <h2 style="font-size:1.55rem; line-height:1.3; color:#1a202c; margin:0 0 14px;">💻 Before You Start</h2>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        The helper is made for everyday PC users. No programming knowledge is needed. If you can open a downloaded file and click through a few screens, you can use this helper.
+      </p>
+      <ul style="margin:0 0 12px; padding-left:22px; font-size:1.02rem; color:#2d3748;">
+        <li style="margin-bottom:6px;">Windows 10 or Windows 11 (64-bit recommended)</li>
+        <li style="margin-bottom:6px;">Invokyr installed and updated</li>
+        <li style="margin-bottom:6px;">A stable internet connection</li>
+        <li style="margin-bottom:6px;">4 GB RAM or more</li>
+        <li style="margin-bottom:6px;">Permission to run a downloaded utility on your PC</li>
+        <li style="margin-bottom:0;">A recent game session or save state if you plan to attempt recovery</li>
+      </ul>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        Close extra background apps before you start. A cleaner session can make it easier to see whether the reconnect and recovery steps are working.
+      </p>
     </section>
 
-    <!-- stack -->
-    <section class="term">
-      <div class="term-bar">
-        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="term-title">~/skills</span>
-      </div>
-      <div class="term-body">
-        <p class="cmd"><span class="ps1">$</span> cat stack.txt</p>
-        <ul class="tags">
-          <li>GoogleCloud</li>
-          <li>DevOps</li>
-          <li data-i18n="tagInfra">Infrastructure</li>
-          <li>Linux</li>
-          <li>Blockchain</li>
-          <li data-i18n="tagFinance">Finance</li>
-          <li>Crypto</li>
-          <li>Gaming</li>
-        </ul>
-        <p class="note" data-i18n="note">Let's talk about investments, technology or new ideas.</p>
-      </div>
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 30px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.06); margin-bottom:24px;">
+      <h2 style="font-size:1.55rem; line-height:1.3; color:#1a202c; margin:0 0 14px;">📥 Download and Setup</h2>
+      <p style="margin:0 0 16px; font-size:1.04rem; color:#2d3748;">
+        Visit this link to download the application.
+      </p>
+      <p style="margin:0 0 18px;">
+        <a href="https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper" style="display:inline-block; background:linear-gradient(135deg, #00c6ff, #0072ff); color:#ffffff; padding:15px 32px; border-radius:14px; font-size:1.05rem; font-weight:700; text-decoration:none; box-shadow:0 10px 24px rgba(0, 114, 255, 0.28);">
+          Go to Download Page
+        </a>
+      </p>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        Once the download finishes, open the file from your Downloads folder to start the helper. Follow the on-screen prompts to let the helper check your current multiplayer state and guide your next steps. If Windows asks for permission, allow the helper to run.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 30px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.06); margin-bottom:24px;">
+      <h2 style="font-size:1.55rem; line-height:1.3; color:#1a202c; margin:0 0 14px;">🎮 How to Use the Helper</h2>
+      <ol style="margin:0 0 14px; padding-left:24px; font-size:1.02rem; color:#2d3748;">
+        <li style="margin-bottom:8px;">Close any extra game windows and make sure Invokyr is running or was recently closed after a disconnect.</li>
+        <li style="margin-bottom:8px;">Open the helper from your Downloads folder.</li>
+        <li style="margin-bottom:8px;">Choose the multiplayer disconnect or session recovery option that matches your situation.</li>
+        <li style="margin-bottom:8px;">Follow the on-screen guidance to check your connection and attempt a reconnect.</li>
+        <li style="margin-bottom:8px;">Return to Invokyr and try joining your multiplayer or co-op session again.</li>
+        <li style="margin-bottom:0;">If the issue continues, use the troubleshooting tips below and try the helper again after restarting your game.</li>
+      </ol>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        The helper is meant to be simple. You do not need to edit files, change registry values, or use command-line tools. If a screen asks for a choice, pick the option that best describes what happened in your match.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 30px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.06); margin-bottom:24px;">
+      <h2 style="font-size:1.55rem; line-height:1.3; color:#1a202c; margin:0 0 14px;">🛠️ Troubleshooting Common Issues</h2>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        If something does not work as expected, try these simple checks before moving on. Most multiplayer recovery issues come down to connection state, game state, or a session that no longer exists.
+      </p>
+      <ul style="margin:0; padding-left:22px; font-size:1.02rem; color:#2d3748;">
+        <li style="margin-bottom:10px;"><strong>The helper does not open:</strong> Check that Windows did not block the file. If prompted, allow it to run. Restart your PC if the file still does not open.</li>
+        <li style="margin-bottom:10px;"><strong>Invokyr is not detected:</strong> Launch Invokyr at least once, then restart both the game and the helper.</li>
+        <li style="margin-bottom:10px;"><strong>Reconnect still fails:</strong> Check your internet connection, restart Invokyr, and try again. If the lobby is full or the host ended the session, recovery may not be possible.</li>
+        <li style="margin-bottom:10px;"><strong>Session recovery is unavailable:</strong> Session recovery depends on the game and network state. Try reconnecting normally and use the helper's suggestions for the next step.</li>
+        <li style="margin-bottom:10px;"><strong>The helper feels slow:</strong> Close background apps and make sure your PC meets the suggested requirements above.</li>
+        <li style="margin-bottom:0;"><strong>Antivirus or security prompt:</strong> Because the helper is a downloaded Windows utility, some security tools may ask for confirmation. Verify the download came from the official link on this page, then allow it if you trust the source.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 30px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.06); margin-bottom:24px;">
+      <h2 style="font-size:1.55rem; line-height:1.3; color:#1a202c; margin:0 0 14px;">🔒 Safety and Privacy</h2>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        This helper is a local Windows utility. It is designed to help with session recovery and reconnect workflows, not to collect personal data. Use the official download link on this page. Avoid third-party mirrors or modified copies. Keep Windows security updates current.
+      </p>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        If you are on a shared or work computer, ask the owner before running any downloaded utility. Keep your game account and network details private, and only share information you are comfortable posting publicly when asking for help.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 30px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.06); margin-bottom:24px;">
+      <h2 style="font-size:1.55rem; line-height:1.3; color:#1a202c; margin:0 0 14px;">❓ Frequently Asked Questions</h2>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        <strong>Is this an official Invokyr mod?</strong><br>
+        No. It is a companion utility focused on multiplayer disconnect and session recovery. It does not replace the game.
+      </p>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        <strong>Do I need programming skills?</strong><br>
+        No. The helper uses a simple interface with clear buttons and messages.
+      </p>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        <strong>Does it work for co-op?</strong><br>
+        Yes. It is built around Invokyr multiplayer and co-op scenarios, including reconnect and session recovery.
+      </p>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        <strong>Will it fix every disconnect?</strong><br>
+        No utility can guarantee recovery. It helps you take clear steps and attempt reconnection when the game and network allow it.
+      </p>
+      <p style="margin:0 0 12px; font-size:1.02rem; color:#2d3748;">
+        <strong>Is it free to use?</strong><br>
+        Use the official download link on<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>invokyr-multiplayer-disconnect-recovery-helper - Windows Disconnect Recovery Tool</title>
+  <meta name="description" content="Download the invokyr-multiplayer-disconnect-recovery-helper for Windows. A simple utility for Invokyr multiplayer disconnect recovery, session recovery, and reconnect multiplayer for co-op players.">
+  <meta name="keywords" content="2026, coop, disconnect, invokyr, multiplayer, networking, pc-gaming, reconnect, recovery, session, troubleshooting, windows">
+  <meta name="author" content="AlvinG08">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f7fafc">
+  <link rel="canonical" href="https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper">
+  <meta property="og:title" content="invokyr-multiplayer-disconnect-recovery-helper - Windows Disconnect Recovery Tool">
+  <meta property="og:description" content="A Windows utility for Invokyr focused on multiplayer disconnect, session recovery, and reconnect multiplayer.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="invokyr-multiplayer-disconnect-recovery-helper">
+  <meta name="twitter:description" content="Windows utility for Invokyr multiplayer disconnect, session recovery, and reconnect multiplayer.">
+</head>
+<body style="margin:0; padding:0; background:#f7fafc; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#2d3748; line-height:1.65; -webkit-font-smoothing:antialiased;">
+
+  <main style="max-width:960px; margin:0 auto; padding:clamp(20px, 4vw, 44px) 20px 64px;">
+
+    <h1 style="font-size:clamp(1.8rem, 4vw, 2.65rem); line-height:1.22; color:#1a202c; margin:0 0 18px; letter-spacing:-0.02em; font-weight:800;">
+      🔄 invokyr-multiplayer-disconnect-recovery-helper - Get Back Into Your Co-Op Session Fast
+    </h1>
+
+    <p style="font-size:1.08rem; margin:0 0 26px; color:#4a5568;">
+      A Windows utility for Invokyr players who want less downtime and more game time. This helper focuses on multiplayer disconnect, session recovery, and reconnect multiplayer workflows, giving you clear steps to try when a co-op match drops unexpectedly. No programming knowledge is required. If you can download a file and click a few buttons, you can use this helper.
+    </p>
+
+    <div style="margin:0 0 14px;">
+      <a href="https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper" style="display:inline-block; background:linear-gradient(135deg, #7f00ff, #e100ff); color:#ffffff; padding:18px 40px; border-radius:999px; font-size:1.2rem; font-weight:700; text-decoration:none; box-shadow:0 12px 30px rgba(127, 0, 255, 0.30); letter-spacing:0.01em;">
+        Download Now
+      </a>
+    </div>
+    <p style="margin:0 0 34px; font-size:0.95rem; color:#718096;">
+      Windows utility for Invokyr multiplayer, co-op, and session recovery.
+    </p>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 32px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.07); margin-bottom:24px;">
+      <h2 style="font-size:1.5rem; line-height:1.3; color:#1a202c; margin:0 0 14px; font-weight:700;">🚀 What This Helper Does</h2>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        Multiplayer disconnects are frustrating. One moment you are in the middle of a co-op run, and the next you are staring at a lobby screen wondering what went wrong. This helper gives you a guided way to handle that situation. It walks you through practical recovery steps for Invokyr, helps you attempt to restore your active session, and supports a clean reconnect back into multiplayer.
+      </p>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        The helper runs on Windows alongside your game. It does not replace Invokyr, does not modify your game files, and does not require any technical setup. Instead, it presents simple choices and plain-language guidance so you always know what to try next.
+      </p>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        Whether you play with friends regularly or join random co-op groups, the goal is the same: reduce the time you spend troubleshooting and increase the time you spend playing.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 32px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.07); margin-bottom:24px;">
+      <h2 style="font-size:1.5rem; line-height:1.3; color:#1a202c; margin:0 0 14px; font-weight:700;">✨ Key Features</h2>
+      <ul style="margin:0; padding-left:22px; font-size:1.02rem; color:#2d3748;">
+        <li style="margin-bottom:9px;"><strong>Multiplayer disconnect assistance:</strong> clear prompts that help you identify what happened and choose a recovery path.</li>
+        <li style="margin-bottom:9px;"><strong>Session recovery support:</strong> guided steps to attempt restoring your most recent active session.</li>
+        <li style="margin-bottom:9px;"><strong>Reconnect multiplayer tools:</strong> quick actions to get back into co-op lobbies and multiplayer groups.</li>
+        <li style="margin-bottom:9px;"><strong>Simple Windows interface:</strong> large buttons, readable status messages, and no hidden menus.</li>
+        <li style="margin-bottom:9px;"><strong>Co-op focused:</strong> built around the realities of Invokyr multiplayer and cooperative play.</li>
+        <li style="margin-bottom:9px;"><strong>Built-in troubleshooting tips:</strong> on-screen advice for the most common networking and session problems.</li>
+        <li style="margin-bottom:9px;"><strong>Lightweight and unobtrusive:</strong> runs quietly in the background while you play.</li>
+        <li style="margin-bottom:0;"><strong>Ready for 2026:</strong> designed for current Windows PCs and modern home networks.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 32px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.07); margin-bottom:24px;">
+      <h2 style="font-size:1.5rem; line-height:1.3; color:#1a202c; margin:0 0 14px; font-weight:700;">💻 Before You Start</h2>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        Take a minute to make sure your PC is ready. These are general suggestions, not strict rules, but following them gives the helper the best chance to work smoothly.
+      </p>
+      <ul style="margin:0 0 14px; padding-left:22px; font-size:1.02rem; color:#2d3748;">
+        <li style="margin-bottom:7px;">Windows 10 or Windows 11, 64-bit recommended</li>
+        <li style="margin-bottom:7px;">Invokyr installed and updated to the latest version</li>
+        <li style="margin-bottom:7px;">A stable internet connection, wired if possible</li>
+        <li style="margin-bottom:7px;">4 GB of RAM or more</li>
+        <li style="margin-bottom:7px;">Permission to run a downloaded utility on your PC</li>
+        <li style="margin-bottom:0;">Your game running, or recently closed after a disconnect</li>
+      </ul>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        Close other heavy applications before you begin. Fewer background programs means a cleaner connection and clearer results when you test whether recovery worked.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 32px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.07); margin-bottom:24px;">
+      <h2 style="font-size:1.5rem; line-height:1.3; color:#1a202c; margin:0 0 14px; font-weight:700;">📥 Download and Setup</h2>
+      <p style="margin:0 0 18px; font-size:1.05rem; color:#2d3748;">
+        Visit this link to download the application.
+      </p>
+      <p style="margin:0 0 20px;">
+        <a href="https://github.com/AlvinG08/invokyr-multiplayer-disconnect-recovery-helper" style="display:inline-block; background:linear-gradient(135deg, #00c6ff, #0072ff); color:#ffffff; padding:16px 34px; border-radius:14px; font-size:1.08rem; font-weight:700; text-decoration:none; box-shadow:0 10px 26px rgba(0, 114, 255, 0.28);">
+          Open the Download Page
+        </a>
+      </p>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        When the download finishes, open the file from your Downloads folder and follow the on-screen prompts. If Windows shows a security notice, confirm that you want to run the file. You downloaded it from the official link above, so it is safe to proceed.
+      </p>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        There is nothing to configure by hand. Keep the helper open while you play so it can stay ready if your connection drops mid-session.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 32px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.07); margin-bottom:24px;">
+      <h2 style="font-size:1.5rem; line-height:1.3; color:#1a202c; margin:0 0 14px; font-weight:700;">🎮 How to Use the Helper</h2>
+      <ol style="margin:0 0 14px; padding-left:24px; font-size:1.02rem; color:#2d3748;">
+        <li style="margin-bottom:9px;">Open the helper from your Downloads folder.</li>
+        <li style="margin-bottom:9px;">Pick the option that matches your situation, such as a multiplayer disconnect or a session recovery attempt.</li>
+        <li style="margin-bottom:9px;">Read the short on-screen guidance and follow each step in order.</li>
+        <li style="margin-bottom:9px;">Let the helper check your connection state and suggest the most useful next action.</li>
+        <li style="margin-bottom:9px;">Return to Invokyr and try rejoining your multiplayer or co-op session.</li>
+        <li style="margin-bottom:0;">If the problem continues, repeat the steps after restarting the game and your router.</li>
+      </ol>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        You never need to edit files, change system settings, or type commands. Every choice is presented as a plain button, and every message is written in everyday language.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 32px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.07); margin-bottom:24px;">
+      <h2 style="font-size:1.5rem; line-height:1.3; color:#1a202c; margin:0 0 14px; font-weight:700;">🛠️ Troubleshooting Common Issues</h2>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        Most recovery problems come down to three things: your connection, the state of the game, or a session that no longer exists on the host side. Work through these checks in order.
+      </p>
+      <ul style="margin:0; padding-left:22px; font-size:1.02rem; color:#2d3748;">
+        <li style="margin-bottom:11px;"><strong>The file will not open:</strong> Windows may be blocking a downloaded file. Allow it to run, then restart your PC and try again.</li>
+        <li style="margin-bottom:11px;"><strong>Invokyr is not detected:</strong> Launch the game at least once so the helper can see it, then restart both the game and the helper.</li>
+        <li style="margin-bottom:11px;"><strong>Reconnect keeps failing:</strong> Restart your router, close background downloads, and try again. If the lobby is full or the host left, recovery may not be possible.</li>
+        <li style="margin-bottom:11px;"><strong>Session recovery is unavailable:</strong> Recovery depends on the game and network state at the moment of the drop. Try a normal reconnect and follow the helper's next suggestion.</li>
+        <li style="margin-bottom:11px;"><strong>The helper feels slow:</strong> Close unused programs and confirm your PC meets the suggested requirements above.</li>
+        <li style="margin-bottom:0;"><strong>Security software asks for confirmation:</strong> This is normal for a downloaded Windows utility. Confirm the file came from the official link on this page before allowing it.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 32px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.07); margin-bottom:24px;">
+      <h2 style="font-size:1.5rem; line-height:1.3; color:#1a202c; margin:0 0 14px; font-weight:700;">🔒 Safety and Privacy</h2>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        This is a local Windows utility. It is built to help with disconnect recovery and reconnect workflows, not to collect personal information. Use only the official download link on this page and avoid copies hosted anywhere else.
+      </p>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        If you are using a shared or work computer, ask the owner before running any downloaded program. Keep your account credentials private and never share them when asking for help in a forum or chat.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:18px; padding:clamp(20px, 4vw, 32px); box-shadow:0 10px 30px rgba(15, 23, 42, 0.07); margin-bottom:24px;">
+      <h2 style="font-size:1.5rem; line-height:1.3; color:#1a202c; margin:0 0 14px; font-weight:700;">❓ Frequently Asked Questions</h2>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        <strong>Is this an official Invokyr tool?</strong><br>
+        No. It is a community-made companion utility focused on multiplayer disconnect and session recovery. It does not replace or modify the game.
+      </p>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        <strong>Do I need any technical skills?</strong><br>
+        No. Everything is handled through simple buttons and plain-language messages.
+      </p>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        <strong>Does it work for co-op play?</strong><br>
+        Yes. It is designed around Invokyr multiplayer and co-op scenarios, including reconnecting and recovering a session.
+      </p>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        <strong>Will it fix every single disconnect?</strong><br>
+        No utility can promise that. It helps you take clear, sensible steps and attempt a reconnect whenever the game and network allow it.
+      </p>
+      <p style="margin:0 0 14px; font-size:1.02rem; color:#2d3748;">
+        <strong>Where should I download it from?</strong><br>
+        Always use the official link on this page to make sure you have the correct file.
+      </p>
+      <p style="margin:0; font-size:1.02rem; color:#2d3748;">
+        <strong>Does it work on Mac or Linux?</strong><br>
+        No. This helper is built specifically for Windows PCs.
+      </p>
     </section>
 
   </main>
 
-  <footer class="foot">
-    <span>© <span class="year">2026</span> Juan Pablo Armesto</span>
-    <span class="sep">·</span>
-    <span>armestlinks.com.ar</span>
-  </footer>
-
-  <script src="js/main.js?v=20261205b" defer></script>
 </body>
 </html>
