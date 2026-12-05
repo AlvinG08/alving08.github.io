@@ -83,6 +83,11 @@
 
   applyLang(getLang());
 
+  /* ---------- Email (assembled at runtime so scrapers can't read it) ---------- */
+  document.querySelectorAll('.js-mail').forEach((a) => {
+    a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d;
+  });
+
   /* ---------- Footer year ---------- */
   const year = document.querySelector('.year');
   if (year) year.textContent = new Date().getFullYear();

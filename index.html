@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>ArmestLinks — Juan Pablo Armesto</title>
   <meta name="description" content="Juan Pablo Armesto — IT Infra Engineer. Cloud, DevOps, finance and blockchain. Google Cloud certified.">
   <meta name="author" content="Juan Pablo Armesto">
@@ -27,32 +29,9 @@
   <link rel="apple-touch-icon" sizes="180x180" href="images/site-icon-180.png">
 
   <!-- Apply saved theme/language before paint to avoid a flash -->
-  <script>
-    (function () {
-      var d = document.documentElement;
-      var params = new URLSearchParams(location.search);
-      var theme = localStorage.getItem('theme') ||
-        (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-      // Browser language: first of the user's preferred languages that we support
-      function browserLang() {
-        var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
-        for (var i = 0; i < list.length; i++) {
-          var code = String(list[i]).toLowerCase().slice(0, 2);
-          if (code === 'es' || code === 'en') return code;
-        }
-        return 'en';
-      }
-      var lang = params.get('lang') || localStorage.getItem('lang') || browserLang();
-      if (lang !== 'es' && lang !== 'en') lang = 'en';
-      d.setAttribute('data-theme', theme);
-      d.setAttribute('data-lang', lang);
-      d.setAttribute('lang', lang);
-    })();
-  </script>
+  <script src="js/boot.js"></script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -118,7 +97,7 @@
 
         <ul class="links">
           <li>
-            <a class="link primary" href="mailto:armestlinks@outlook.com">
+            <a class="link primary js-mail" href="#contact" data-u="armestlinks" data-d="outlook.com">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="label" data-i18n="email">Send me an email</span>
               <span class="file">contact.sh</span>
