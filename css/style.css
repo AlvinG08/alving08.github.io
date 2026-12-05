@@ -290,7 +290,6 @@ h1 { font-size: 22px; line-height: 1.25; font-weight: 700; letter-spacing: -0.01
 }
 .page-404 .bio { margin-top: 12px; margin-bottom: 18px; }
 .page-404 .stack { flex: 1; justify-content: center; }
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Footer */
 .foot {
