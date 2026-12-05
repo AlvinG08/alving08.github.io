@@ -63,12 +63,22 @@
     history.replaceState(null, '', url);
   });
 
-  themeBtn.addEventListener('click', () => {
-    const next = getTheme() === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    localStorage.setItem('theme', next);
+  function setTheme(theme) {
+    root.setAttribute('data-theme', theme);
     applyLang(getLang());
     rain.refreshColors();
+  }
+
+  themeBtn.addEventListener('click', () => {
+    const next = getTheme() === 'dark' ? 'light' : 'dark';
+    localStorage.setItem('theme', next);
+    setTheme(next);
+  });
+
+  // Follow the system theme live, until the visitor picks one with the button
+  const systemLight = matchMedia('(prefers-color-scheme: light)');
+  systemLight.addEventListener('change', (e) => {
+    if (!localStorage.getItem('theme')) setTheme(e.matches ? 'light' : 'dark');
   });
 
   applyLang(getLang());

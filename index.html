@@ -33,8 +33,16 @@
       var params = new URLSearchParams(location.search);
       var theme = localStorage.getItem('theme') ||
         (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-      var lang = params.get('lang') || localStorage.getItem('lang') ||
-        ((navigator.language || '').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+      // Browser language: first of the user's preferred languages that we support
+      function browserLang() {
+        var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+        for (var i = 0; i < list.length; i++) {
+          var code = String(list[i]).toLowerCase().slice(0, 2);
+          if (code === 'es' || code === 'en') return code;
+        }
+        return 'en';
+      }
+      var lang = params.get('lang') || localStorage.getItem('lang') || browserLang();
       if (lang !== 'es' && lang !== 'en') lang = 'en';
       d.setAttribute('data-theme', theme);
       d.setAttribute('data-lang', lang);
@@ -86,9 +94,6 @@
         <p class="bio" data-i18n="bio">Passionate about finance, blockchain and technological innovation. Currently driving cloud infrastructure and systems as a multi-certified IT Infra Engineer.</p>
 
         <nav class="socials" aria-label="Social">
-          <a href="https://github.com/armestlinks" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-          </a>
           <a href="https://www.linkedin.com/in/armestlinks/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
           </a>
@@ -106,10 +111,10 @@
     <section class="term">
       <div class="term-bar">
         <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="term-title">~/links</span>
+        <span class="term-title">~/contact</span>
       </div>
       <div class="term-body">
-        <p class="cmd"><span class="ps1">$</span> ls ./links</p>
+        <p class="cmd"><span class="ps1">$</span> ls -la</p>
 
         <ul class="links">
           <li>
@@ -117,13 +122,6 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <span class="label" data-i18n="email">Send me an email</span>
               <span class="file">contact.sh</span>
-            </a>
-          </li>
-          <li>
-            <a class="link" href="https://www.linkedin.com/in/armestlinks/" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-              <span class="label" data-i18n="profile">Professional profile</span>
-              <span class="file">linkedin.url</span>
             </a>
           </li>
           <li>
@@ -151,7 +149,7 @@
         <span class="term-title">~/skills</span>
       </div>
       <div class="term-body">
-        <p class="cmd"><span class="ps1">$</span> cat skills.txt</p>
+        <p class="cmd"><span class="ps1">$</span> cat stack.txt</p>
         <ul class="tags">
           <li>Google Cloud</li>
           <li>DevOps</li>
